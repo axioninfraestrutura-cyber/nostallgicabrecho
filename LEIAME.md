@@ -40,7 +40,7 @@ Escolha uma opção:
 
 Os links ficam assim:
 - `https://seusite/` → loja
-- `https://seusite/admin.html` → painel
+- `https://seusite/admin` → painel
 
 ## Como funciona
 - **Tempo real:** a loja escuta o Firestore. Quando uma peça muda de status, a mudança aparece na hora para todo mundo, inclusive na sacolinha de quem estava de olho nela.
