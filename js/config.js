@@ -15,7 +15,7 @@ window.LOJA_CONFIG = {
   instagram: "https://www.instagram.com/nostallgicabrecho/",
 
   // WhatsApp que recebe os pedidos: 55 + DDD + número, só dígitos
-  whatsapp: "5592900000000", // <<< TROCAR
+  whatsapp: "5592985805173",
 
   // Chave Pix mostrada depois do pedido (deixe "" para não mostrar)
   chavePix: "",
