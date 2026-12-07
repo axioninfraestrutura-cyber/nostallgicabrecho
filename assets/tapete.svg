@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="240" height="240" viewBox="0 0 240 240">
+  <defs>
+    <!-- ===== motivos ===== -->
+    <g id="petala"><ellipse cx="0" cy="-7" rx="3.6" ry="6.8" fill="#dcd5c1" stroke="#0e1d52" stroke-width="1.2"/></g>
+    <g id="roseta">
+      <use xlink:href="#petala"/><use xlink:href="#petala" transform="rotate(45)"/>
+      <use xlink:href="#petala" transform="rotate(90)"/><use xlink:href="#petala" transform="rotate(135)"/>
+      <use xlink:href="#petala" transform="rotate(180)"/><use xlink:href="#petala" transform="rotate(225)"/>
+      <use xlink:href="#petala" transform="rotate(270)"/><use xlink:href="#petala" transform="rotate(315)"/>
+      <circle r="4.4" fill="#c9b46a" stroke="#0e1d52" stroke-width="1.2"/>
+      <circle r="1.6" fill="#6b1532"/>
+    </g>
+    <g id="flor" stroke="#0e1d52" stroke-width=".9">
+      <circle cx="0" cy="-3.7" r="2.9" fill="#d8cfb8"/>
+      <circle cx="3.5" cy="-1.1" r="2.9" fill="#d8cfb8"/>
+      <circle cx="2.2" cy="3" r="2.9" fill="#d8cfb8"/>
+      <circle cx="-2.2" cy="3" r="2.9" fill="#d8cfb8"/>
+      <circle cx="-3.5" cy="-1.1" r="2.9" fill="#d8cfb8"/>
+      <circle r="1.8" fill="#c9b46a"/>
+    </g>
+    <path id="folha" d="M0 0C5-5.5 12-5.5 18 0C12 5.5 5 5.5 0 0Z" fill="#a8916f" stroke="#0e1d52" stroke-width="1"/>
+    <path id="folhaClara" d="M0 0C5-5 11-5 16 0C11 5 5 5 0 0Z" fill="#d6ccb4" stroke="#0e1d52" stroke-width="1"/>
+    <!-- palmeta (flor-de-lótus estilizada) apontando para cima -->
+    <g id="palmeta">
+      <path d="M0 6C-14 4-20-8-12-18C-9-10-5-8 0-8C5-8 9-10 12-18C20-8 14 4 0 6Z" fill="#a8916f" stroke="#0e1d52" stroke-width="1.3"/>
+      <path d="M0-4C-6-10-6-20 0-30C6-20 6-10 0-4Z" fill="#dcd5c1" stroke="#0e1d52" stroke-width="1.2"/>
+      <path d="M-8-6C-10-12-9-17-6-21M8-6C10-12 9-17 6-21" fill="none" stroke="#0e1d52" stroke-width="1"/>
+      <circle cy="-1" r="2.6" fill="#6b1532" stroke="#0e1d52" stroke-width=".8"/>
+    </g>
+    <!-- gavinha enrolada (marfim com contorno azul) -->
+    <g id="gavinha" fill="none" stroke-linecap="round">
+      <path d="M0 0C10-2 18-10 18-20C18-28 10-31 6-26C3-22 7-17 11-19" stroke="#0e1d52" stroke-width="4.4"/>
+      <path d="M0 0C10-2 18-10 18-20C18-28 10-31 6-26C3-22 7-17 11-19" stroke="#d9d3c3" stroke-width="2"/>
+    </g>
+    <!-- ramo -->
+    <g id="ramo">
+      <path d="M0 20C-2 8 2 0 0-14M0 2C6 0 10-4 13-10M0 6C-6 4-11 0-13-6" fill="none" stroke="#0e1d52" stroke-width="1.5" stroke-linecap="round"/>
+      <use xlink:href="#folha" transform="translate(0 11) rotate(28)"/>
+      <use xlink:href="#folha" transform="translate(0 13) rotate(152)"/>
+      <use xlink:href="#folhaClara" transform="translate(1 -3) rotate(-42) scale(.8)"/>
+      <use xlink:href="#flor" transform="translate(0 -17)"/>
+      <use xlink:href="#flor" transform="translate(14 -12) scale(.85)"/>
+      <use xlink:href="#flor" transform="translate(-14 -8) scale(.85)"/>
+    </g>
+    <!-- composição que preenche cada célula entre os arabescos -->
+    <g id="celula">
+      <use xlink:href="#palmeta" transform="translate(0 -14) scale(1.05)"/>
+      <use xlink:href="#palmeta" transform="translate(0 14) rotate(180) scale(1.05)"/>
+      <use xlink:href="#ramo" transform="translate(-30 -2) rotate(-80) scale(.95)"/>
+      <use xlink:href="#ramo" transform="translate(30 2) rotate(100) scale(.95)"/>
+      <use xlink:href="#gavinha" transform="translate(8 -44)"/>
+      <use xlink:href="#gavinha" transform="translate(-8 44) rotate(180)"/>
+      <use xlink:href="#gavinha" transform="translate(-50 -26) scale(-.85 .85)"/>
+      <use xlink:href="#gavinha" transform="translate(50 26) scale(.85 -.85) rotate(180)"/>
+      <use xlink:href="#ramo" transform="translate(-14 -66) rotate(-25) scale(.8)"/>
+      <use xlink:href="#ramo" transform="translate(14 66) rotate(155) scale(.8)"/>
+      <use xlink:href="#ramo" transform="translate(58 -18) rotate(60) scale(.75)"/>
+      <use xlink:href="#ramo" transform="translate(-58 18) rotate(-120) scale(.75)"/>
+      <use xlink:href="#folha" transform="translate(-24 -40) rotate(-130)"/>
+      <use xlink:href="#folha" transform="translate(24 40) rotate(50)"/>
+      <use xlink:href="#folhaClara" transform="translate(30 -36) rotate(-50)"/>
+      <use xlink:href="#folhaClara" transform="translate(-30 36) rotate(130)"/>
+      <use xlink:href="#flor" transform="translate(-40 -50) scale(.9)"/>
+      <use xlink:href="#flor" transform="translate(40 50) scale(.9)"/>
+      <use xlink:href="#flor" transform="translate(70 4) scale(.8)"/>
+      <use xlink:href="#flor" transform="translate(-70 -4) scale(.8)"/>
+      <use xlink:href="#flor" transform="translate(4 -84) scale(.8)"/>
+      <use xlink:href="#flor" transform="translate(-4 84) scale(.8)"/>
+      <use xlink:href="#roseta" transform="scale(.75)"/>
+    </g>
+
+    <!-- ===== arabescos (faixas de nuvem) ===== -->
+    <path id="curvaA" d="M0 0C95 18 25 102 120 120C215 138 145 222 240 240"/>
+    <path id="curvaB" d="M240 0C145 18 215 102 120 120C25 138 95 222 0 240"/>
+    <g id="faixa" fill="none" stroke-linecap="round">
+      <!-- borda recortada azul (bolinhas ao longo da curva) -->
+      <use xlink:href="#curvaA" stroke="#0e1d52" stroke-width="30" stroke-dasharray="0 13"/>
+      <use xlink:href="#curvaB" stroke="#0e1d52" stroke-width="30" stroke-dasharray="0 13"/>
+      <use xlink:href="#curvaA" stroke="#0e1d52" stroke-width="24"/>
+      <use xlink:href="#curvaB" stroke="#0e1d52" stroke-width="24"/>
+      <!-- faixa marfim -->
+      <use xlink:href="#curvaA" stroke="#d9d3c3" stroke-width="15"/>
+      <use xlink:href="#curvaB" stroke="#d9d3c3" stroke-width="15"/>
+      <!-- miolo azul com pontilhado -->
+      <use xlink:href="#curvaA" stroke="#1b2b6b" stroke-width="6"/>
+      <use xlink:href="#curvaB" stroke="#1b2b6b" stroke-width="6"/>
+      <use xlink:href="#curvaA" stroke="#d9d3c3" stroke-width="1.6" stroke-dasharray="2.5 5"/>
+      <use xlink:href="#curvaB" stroke="#d9d3c3" stroke-width="1.6" stroke-dasharray="2.5 5"/>
+      <!-- pontinhos marfim na borda azul -->
+      <use xlink:href="#curvaA" stroke="#d9d3c3" stroke-width="2.2" stroke-dasharray="0 13" stroke-dashoffset="6.5" transform="translate(0 -10.5)" opacity=".0"/>
+    </g>
+    <g id="medalhao">
+      <circle r="27" fill="#0e1d52"/>
+      <circle r="23" fill="#6b1532" stroke="#d9d3c3" stroke-width="2.4"/>
+      <circle r="18" fill="none" stroke="#c9b46a" stroke-width="1.2" stroke-dasharray="1.5 2.6"/>
+      <use xlink:href="#roseta" transform="scale(1.25)"/>
+    </g>
+
+    <!-- ===== textura de lã ===== -->
+    <filter id="mancha" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="2" seed="3" stitchTiles="stitch"/>
+      <feColorMatrix values="0 0 0 0 .55  0 0 0 0 .14  0 0 0 0 .28  0 0 0 1.4 -.55"/>
+    </filter>
+    <filter id="la" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".8 1.2" numOctaves="2" seed="7" stitchTiles="stitch"/>
+      <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.7 1.2"/>
+    </filter>
+    <filter id="macio"><feGaussianBlur stdDeviation=".45"/></filter>
+    <pattern id="nos" width="3" height="3" patternUnits="userSpaceOnUse">
+      <rect width="1.5" height="1.5" fill="#000" opacity=".14"/>
+    </pattern>
+  </defs>
+
+  <!-- campo vinho com variação de cor -->
+  <rect width="240" height="240" fill="#5f132d"/>
+  <rect width="240" height="240" filter="url(#mancha)" opacity=".55"/>
+
+  <g filter="url(#macio)">
+    <!-- células floridas (centro em cada meio de lado; repetidas para encaixar) -->
+    <use xlink:href="#celula" transform="translate(120 0)"/>
+    <use xlink:href="#celula" transform="translate(120 240)"/>
+    <use xlink:href="#celula" transform="translate(0 120) rotate(90)"/>
+    <use xlink:href="#celula" transform="translate(240 120) rotate(90)"/>
+    <!-- arabescos -->
+    <use xlink:href="#faixa"/>
+    <!-- medalhões nos cruzamentos -->
+    <use xlink:href="#medalhao" transform="translate(120 120)"/>
+    <use xlink:href="#medalhao"/>
+    <use xlink:href="#medalhao" transform="translate(240 0)"/>
+    <use xlink:href="#medalhao" transform="translate(0 240)"/>
+    <use xlink:href="#medalhao" transform="translate(240 240)"/>
+  </g>
+
+  <!-- pelo do tapete -->
+  <rect width="240" height="240" fill="url(#nos)"/>
+  <rect width="240" height="240" filter="url(#la)" opacity=".42"/>
+</svg>

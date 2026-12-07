@@ -1,0 +1,40 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // >>> TROQUE pelo(s) e-mail(s) da adm (o mesmo de js/config.js) <<<
+    function isAdmin() {
+      return request.auth != null
+        && request.auth.token.email in ['email-da-gab@exemplo.com'];
+    }
+
+    // Catálogo: todo mundo vê; só a adm cria/edita/exclui.
+    // Visitante só pode RESERVAR uma peça disponível (nada além disso).
+    match /produtos/{id} {
+      allow read: if true;
+      allow create, delete: if isAdmin();
+      allow update: if isAdmin() || (
+        resource.data.status == 'disponivel'
+        && request.resource.data.status == 'reservado'
+        && request.resource.data.diff(resource.data).affectedKeys()
+             .hasOnly(['status', 'reservadoEm', 'pedidoId'])
+      );
+    }
+
+    match /fotos/{id} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    // Pedidos: visitante só cria; só a adm lê/gerencia.
+    match /pedidos/{id} {
+      allow create: if request.resource.data.status == 'novo'
+        && request.resource.data.itens is list
+        && request.resource.data.itens.size() > 0
+        && request.resource.data.itens.size() <= 30
+        && request.resource.data.cliente.nome is string
+        && request.resource.data.cliente.nome.size() <= 80;
+      allow read, update, delete: if isAdmin();
+    }
+  }
+}

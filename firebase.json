@@ -1,0 +1,12 @@
+{
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "hosting": {
+    "public": ".",
+    "ignore": ["firebase.json", "firestore.rules", "LEIAME.md", "**/.*"],
+    "headers": [
+      { "source": "admin.html", "headers": [{ "key": "X-Robots-Tag", "value": "noindex" }] }
+    ]
+  }
+}
